@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1248" height="686" viewBox="0 0 1248 686">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#f6ead8"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff4a8"/>
+      <stop offset="0.45" stop-color="#d6a51d"/>
+      <stop offset="1" stop-color="#fff08a"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b51f31"/>
+      <stop offset="1" stop-color="#74101d"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#5a321a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1248" height="686" fill="url(#bg)"/>
+  <rect x="18" y="18" width="1212" height="650" rx="26" fill="none" stroke="url(#gold)" stroke-width="8"/>
+  <rect x="29" y="29" width="1190" height="628" rx="18" fill="none" stroke="#1f5a3b" stroke-width="3" opacity="0.65"/>
+
+  <!-- garland -->
+  <path d="M92 79 Q624 188 1156 79" fill="none" stroke="#1f5a3b" stroke-width="24" stroke-linecap="round"/>
+  <path d="M92 79 Q624 188 1156 79" fill="none" stroke="#2f7650" stroke-width="12" stroke-dasharray="2 24" stroke-linecap="round"/>
+  <g fill="#c83a42">
+    <circle cx="190" cy="100" r="10"/><circle cx="343" cy="133" r="10"/><circle cx="505" cy="158" r="10"/><circle cx="742" cy="158" r="10"/><circle cx="906" cy="132" r="10"/><circle cx="1060" cy="99" r="10"/>
+  </g>
+  <g fill="#f4cf55">
+    <circle cx="260" cy="120" r="8"/><circle cx="424" cy="148" r="8"/><circle cx="624" cy="162" r="8"/><circle cx="825" cy="147" r="8"/><circle cx="990" cy="119" r="8"/>
+  </g>
+
+  <!-- snowflakes -->
+  <g fill="#b8d9dc" opacity="0.75">
+    <circle cx="108" cy="220" r="4"/><circle cx="145" cy="365" r="5"/><circle cx="250" cy="110" r="4"/><circle cx="454" cy="74" r="5"/><circle cx="790" cy="76" r="4"/><circle cx="1002" cy="224" r="5"/><circle cx="1128" cy="334" r="4"/><circle cx="1158" cy="545" r="5"/><circle cx="94" cy="580" r="4"/><circle cx="219" cy="620" r="5"/>
+  </g>
+
+  <!-- runner / top-centre illustration -->
+  <g transform="translate(624 94)" filter="url(#shadow)">
+    <circle r="74" fill="#78b8cf" stroke="#fff" stroke-width="8"/>
+    <path d="M-44 46 Q-5 19 43 46 L48 74 H-51Z" fill="#eceff1"/>
+    <circle cx="-12" cy="-8" r="14" fill="#f0c8a4"/>
+    <path d="M-28 -11 Q-12 -31 9 -12 L27 13 Q-4 5 -28 13Z" fill="#6d2f24"/>
+    <path d="M-24 -17 Q-10 -43 12 -25 L21 -6 Q-2 -19 -24 -17Z" fill="#b51f31"/>
+    <circle cx="21" cy="-8" r="8" fill="#fff"/>
+    <path d="M-18 7 Q5 1 23 17 L10 48 Q-12 39 -30 21Z" fill="#1f5a3b"/>
+    <path d="M23 16 L43 2" stroke="#f0c8a4" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-20 36 L-38 61 M6 39 L27 63" stroke="#1f2e3a" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- portrait placeholders -->
+  <g font-family="Georgia, serif" text-anchor="middle">
+    <g transform="translate(142 275)" filter="url(#shadow)">
+      <circle r="87" fill="#e7d8c2" stroke="#fff" stroke-width="9"/>
+      <circle cy="-22" r="38" fill="#e6b98f"/>
+      <path d="M-38 60 Q0 17 38 60Z" fill="#1f5a3b"/>
+      <path d="M-44 -30 Q-23 -67 8 -57 Q35 -48 42 -10 Q20 -31 -44 -30Z" fill="#6b402d"/>
+      <path d="M-67 -42 Q-85 -70 -51 -82" fill="none" stroke="#b51f31" stroke-width="10"/>
+    </g>
+
+    <g transform="translate(1106 275)" filter="url(#shadow)">
+      <circle r="87" fill="#d6e1e6" stroke="#fff" stroke-width="9"/>
+      <circle cy="-20" r="38" fill="#a66f4f"/>
+      <path d="M-43 64 Q0 18 43 64Z" fill="#ece6dc"/>
+      <path d="M-39 -20 Q-30 -58 5 -58 Q38 -54 39 -20Z" fill="#7b4b35"/>
+      <rect x="-25" y="-32" width="50" height="26" rx="13" fill="#2a2a2a" opacity="0.9"/>
+    </g>
+
+    <g transform="translate(136 546)" filter="url(#shadow)">
+      <circle r="87" fill="#eee3c9" stroke="#fff" stroke-width="9"/>
+      <circle cy="-23" r="39" fill="#c98d63"/>
+      <path d="M-43 62 Q0 20 43 62Z" fill="#f5f0e7"/>
+      <path d="M-39 -27 Q-25 -65 12 -60 Q36 -52 41 -12 Q8 -35 -39 -27Z" fill="#27211f"/>
+    </g>
+
+    <g transform="translate(447 546)" filter="url(#shadow)">
+      <circle r="87" fill="#c98f65" stroke="#fff" stroke-width="9"/>
+      <circle cy="-24" r="40" fill="#d7a17d"/>
+      <path d="M-45 64 Q0 20 45 64Z" fill="#b51f31"/>
+      <path d="M-39 -25 Q-23 -66 16 -57 Q42 -47 41 -12 Q12 -32 -39 -25Z" fill="#30211d"/>
+    </g>
+
+    <g transform="translate(788 546)" filter="url(#shadow)">
+      <circle r="87" fill="#b8d4df" stroke="#fff" stroke-width="9"/>
+      <circle cy="-20" r="39" fill="#d3a27f"/>
+      <path d="M-43 64 Q0 18 43 64Z" fill="#424f5a"/>
+      <rect x="-38" y="-34" width="76" height="30" rx="15" fill="#2a2a2a" opacity="0.9"/>
+    </g>
+
+    <g transform="translate(1110 546)" filter="url(#shadow)">
+      <circle r="87" fill="#32404a" stroke="#fff" stroke-width="9"/>
+      <circle cy="-23" r="40" fill="#9f6a4b"/>
+      <path d="M-43 64 Q0 18 43 64Z" fill="#1f3d2e"/>
+      <path d="M-39 -27 Q-20 -67 17 -57 Q42 -49 41 -12 Q12 -35 -39 -27Z" fill="#23201e"/>
+      <path d="M-18 -62 Q0 -78 18 -62 L12 -48 Q0 -55 -12 -48Z" fill="#b51f31"/>
+    </g>
+  </g>
+
+  <!-- title -->
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="624" y="350" fill="#74101d" font-size="70" letter-spacing="4" font-weight="700">THE GRAND XMAS</text>
+    <text x="624" y="442" fill="#74101d" font-size="70" letter-spacing="3" font-weight="700">COMPETITION FINAL</text>
+  </g>
+
+  <!-- corner decorations -->
+  <g fill="#b51f31">
+    <circle cx="45" cy="45" r="9"/><circle cx="1203" cy="45" r="9"/><circle cx="45" cy="641" r="9"/><circle cx="1203" cy="641" r="9"/>
+  </g>
+  <g fill="#1f5a3b">
+    <path d="M45 55 l-15 24 l15-6 l15 6z"/><path d="M1203 55 l-15 24 l15-6 l15 6z"/><path d="M45 631 l-15-24 l15 6 l15-6z"/><path d="M1203 631 l-15-24 l15 6 l15-6z"/>
+  </g>
+</svg>
